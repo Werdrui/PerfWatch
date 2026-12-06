@@ -54,3 +54,7 @@ Les données restent sur votre PC : rien n'est envoyé nulle part.
 - Sans droits administrateur, Windows ne donne ni les températures ni l'état SMART des disques : utilisez [HWiNFO](https://www.hwinfo.com/) et [CrystalDiskInfo](https://crystalmark.info/en/software/crystaldiskinfo/).
 - Un gel total (souris figée, PC à redémarrer) ne peut pas être mesuré pendant qu'il se produit ; il apparaît comme une interruption des mesures et un « arrêt brutal » dans les journaux Windows.
 - Les seuils de détection sont des valeurs raisonnables par défaut, pas une vérité absolue : le diagnostic donne des pistes, à confirmer.
+
+## Licence
+
+[MIT](LICENSE)
